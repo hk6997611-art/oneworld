@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        .footer-copyright {
+            color: #222831;
+            background: #e2e8f0;
+            padding: 0.5rem 0;
+            font-size: 1rem;
+            border-radius: 0 0 10px 10px;
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="bg-green-50 pl-15 py-2 flex text-gray-500 gap-7 justify-between" style="position:sticky;top:0;z-index:100;">
+        <img src="img/final-logo-removebg-preview.png" class="h-20 w-30 scale-100 hover:scale-110 duration-300">
+        <div class="flex gap-7 items-center pr-15">
+        <p class="hover:text-yellow-600 hover:px-2 py-1 duration-300"><a href="index.html"><i>Home</i></a></p>
+        <p class="hover:text-yellow-600 hover:px-2 py-1 duration-300"><a href="aboutus.html"><i>About Us</i></a></p>
+        <div class="relative group">
+            <p class="hover:text-yellow-600 hover:px-2 py-1 duration-300"><a href="#"><i>Products</i></a></p>
+            <div class="absolute left-0 mt-2 w-48 bg-white border border-gray-200 rounded shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10">
+                <a href="australian.html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Australian Sandalwood Oil</a>
+                <a href="african.html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">African Sandalwood Oil</a>
+
+            </div>
+            </div>
+        <p class="hover:text-yellow-600 hover:px-2 py-1 duration-300"><a href="ourprescience.html"><i>Our Prescience</i></a></p>
+        <p class="hover:text-yellow-600 hover:px-2 py-1 duration-300"><a href="mission&vision.html"><i>Mission & Vision</i></a></p>
+        <p class="hover:text-yellow-600 hover:px-2 py-1 duration-300"><a href="contact.html"><i>Contact</i></a></p>
+         </div>
+    </header>
+
+    <div class="flex justify-center relative bg-slate-800 pb-3 pt-5">
+     <video src="vid/new-contact.mp4" autoplay muted loop class="w-250"></video>
+
+    </div>
+    <form action="">
+     <div class="bg-slate-800 text-white text-center pt-5 pb-10">
+          <p class="text-4xl font-bold">Contact Us</p>
+          <p class="mt-2 text-lg italic">We would love to hear from you! Please fill out the form below to get in touch with us.</p>
+     
+          <div class="mt-5 flex flex-col items-center gap-4">
+               <input type="text" placeholder="Your Name" class="w-60 p-2 rounded border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500">
+                <input type="text" placeholder="Phone" class="w-60 p-2 rounded border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500">
+               <input type="email" placeholder="Your Email" class="w-60 p-2 rounded border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500">
+               <input type="text" placeholder="Your Location" class="w-60 p-2 rounded border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500">
+               <select name="" id="product of interest " class="w-60 p-2 rounded border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500 bg-slate-800 text-white">
+                    <option value="">Product of Interest</option>
+                    <option value="australian sandalwood oil">Australian Sandalwood Oil</option>
+                    <option value="african sandalwood oil">African Sandalwood Oil</option>
+          
+               </select>
+               <textarea placeholder="Your Message" class="w-60 p-2 rounded border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500 h-32"></textarea>
+               <button type="submit" class="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded transition duration-300">Submit</button>
+          </div>
+    </form>
+
+
+<footer class="bg-slate-400 pt-10  mt-3 pb-10">
+       
+
+        <div class="flex justify-center mb-10">
+            <img src="img/final-logo-removebg-preview.png" class="w-40 h-30 ">
+        </div>
+
+<div class="flex gap-20 justify-center pr-30 pl-25 border-b-1 border-gray-600 pb-5">
+        <div class="text-center w-60 text-white">
+            <h2 class="text-xl font-bold mb-3 ">CONTACT</h2>
+           <p class="scale-100 hover:scale-110 duration-300"> <a href="" class=""><i class="bi bi-telephone-outbound mr-1 text-lg "></i>+91-11-47013541</a></p>
+            
+            <p class="scale-100 hover:scale-110 duration-300"><a href=""><i class="bi bi-envelope mr-1 text-lg"></i> info@oneworldcorporation.in</a></p>
+        </div>
+
+        <div class="text-center w-70 text-white">
+            <h2 class="text-xl font-bold mb-3 ">ADDRESS</h2>
+            <P class="text-lg scale-100 hover:scale-105 duration-300">ONEWORLD CORPORATION (P) LTD.A-4, G.T. KARNAL ROAD INDL. AREA,DELHI-110033,INDIA.</P>
+        </div>
+
+        <div class="text-white text-center w-50 text-xl">
+            <h2 class="font-bold text-xl mb-3">FOLLOW US</h2>
+            <span class="flex gap-7 justify-center mb-2">
+                 <p class="scale-100 hover:scale-130 duration-300"><i class="bi bi-facebook"></i></p>
+                 <p class="scale-100 hover:scale-130 duration-300"><i class="bi bi-instagram"></i></p>
+            </span>
+           
+            <span class="flex gap-7 justify-center ">
+                <p class="scale-100 hover:scale-130 duration-300"><i class="bi bi-twitter"></i></p>
+                <p class="scale-100 hover:scale-130 duration-300"><i class="bi bi-youtube"></i></p>
+            </span>
+        </div>
+</div>
+
+<div class="footer-copyright">
+    <p>© One World Corporation Pvt. LTD. All Rights Reserved. || Design by <a href="https://cwsindia.co.in/portfolio.html" class="text-orange-400">CWS</a></p> 
+</div>
+</footer>
+</body>
+</html>
